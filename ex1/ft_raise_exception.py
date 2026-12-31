@@ -6,6 +6,7 @@ def input_temperature(temp_str: str) -> int:
         raise Exception(f"{temp}°C is too hot for plants (max 40°C)")
     return temp
 
+
 def test_temperature() -> None:
     try:
         temp: str = "25"
@@ -25,7 +26,7 @@ def test_temperature() -> None:
 
     except Exception as e:
         print(f"Caught input_temperature error: {e}")
-    
+
     try:
         print()
         temp = "100"
